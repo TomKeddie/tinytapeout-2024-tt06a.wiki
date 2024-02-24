@@ -1,6 +1,6 @@
 # TODO
 - increase score to 4 bits (done)
-- make winning score flash
-- audit speeds to see if they are all useful
-- speed change needs to reset counters
-- add max score 16 for last round
+- make winning score flash (won't do)
+- audit speeds to see if they are all useful (done)
+- speed change needs to reset counters (done)
+- add max score 19 for last round (done)
